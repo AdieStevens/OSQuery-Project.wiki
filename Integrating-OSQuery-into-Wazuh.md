@@ -8,7 +8,7 @@
 * Once that is on we have to then go BACK to WEB01 where we installed OSQuery and access the Wazuh config file
   * `cd /var/ossec/etc/`
   * sudo nano ossec.conf
-  * Scroll down until you see the header "<!-- OSquery Integration -->" 
+  * Scroll down until you see the header "OSquery Integration" 
   * In here you want to make sure you put `<disabled>no</disbaled>` as `yes`
 * ALSO just a tip anytime you make changes use systemctl for wazuh and restart it 
    * `sudo systemctl restart wazuh-manager`

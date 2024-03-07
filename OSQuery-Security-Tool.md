@@ -13,9 +13,12 @@ There are unified query languages, cross-platform support, real-time monitoring 
 
 | Pros         | Cons         |
 |--------------|--------------|
-| Pro item 1   | Con item 1   |
-| Pro item 2   | Con item 2   |
-| Pro item 3   | Con item 3   |
+|  Centralized Endpoint Visibility: By providing a centralized method for endpoint visibility, OSQuery enables businesses to see a whole picture of their entire IT infrastructure.
+  | Con item 1   |
+| Open Source: Because OSQuery is open-source, it gains from ongoing development and community contributions. This encourages creativity and guarantees the tool's continued relevance in the quickly developing cybersecurity space.   | Con item 2   |
+| Scalability: OSQuery can be deployed in a variety of large enterprise environments due to its efficient scalability design. It can process a large number of queries without materially degrading system performance.| Con item 3   |
+| Query Flexibility: Users can create custom queries that are tailored to their specific needs thanks to the flexibility offered by the SQL-like query language in retrieving specific information.
+   | Con item 3   |
 
 
 

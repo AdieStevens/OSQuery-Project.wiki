@@ -15,7 +15,7 @@
 # Configure OSQuery 
 
 * We want to go to the osquery configuration file which we will create under `/etc/osquery`
-   * nano osquery.conf 
+   * `nano osquery.conf` 
 * From here there is all sorts of directions you go depending on how complex and in depth you want your OSQuery on wazuh to be so you can add all sorts of different flags that OSQuery will track down, however, we created a very simple configuration. 
 
 

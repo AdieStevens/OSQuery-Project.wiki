@@ -1,5 +1,6 @@
 # Initial Install 
 
+* We installed OSquery on Web01 because there was a lot more documentation on how to install this on Linux then windows
 * We have to install yum utils first before because if you do not then you will not be able to do this 
    * `sudo yum install yum-utils`
 * Keep in mind that if you do not have access to internet this will not work! 

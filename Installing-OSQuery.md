@@ -19,6 +19,8 @@
    * `nano osquery.conf` 
 * From here there is all sorts of directions you go depending on how complex and in depth you want your OSQuery on wazuh to be so you can add all sorts of different flags that OSQuery will track down, however, we created a very simple configuration. 
 
+![image](https://github.com/AdieStevens/OSQuery-Project/assets/90576946/b4304034-9b4f-4196-bb72-8ac98f108f9a)
+
 
 * Now we need to enable the osquery daemon to make sure it will run 
    * `sudo systemctl enable --now osqueryd`

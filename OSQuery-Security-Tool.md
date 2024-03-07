@@ -11,16 +11,12 @@ There are unified query languages, cross-platform support, real-time monitoring 
 
 # Pros and Cons of OSQuery
 
-| Pros         | Cons         |
-|--------------|--------------|
-|  Centralized Endpoint Visibility: By providing a centralized method for endpoint visibility, OSQuery enables businesses to see a whole picture of their entire IT infrastructure.
-  | Learning Curve: Using OSQuery may require some time for users who are not familiar with SQL. Documentation and training are essential for efficient use.  |
-| Open Source: Because OSQuery is open-source, it gains from ongoing development and community contributions. This encourages creativity and guarantees the tool's continued relevance in the quickly developing cybersecurity space.   |  Resource Usage: Constant monitoring can still have an impact on system resources, even with OSQuery's lightweight design. In order to prevent performance problems, proper configuration and monitoring are crucial.  |
-| Scalability: OSQuery can be deployed in a variety of large enterprise environments due to its efficient scalability design. It can process a large number of queries without materially degrading system performance.| Restricted Response Time: Although OSQuery offers real-time monitoring features, it might not be as quick as dedicated real-time security tools. It might be necessary for organizations to supplement OSQuery with extra tools in order to detect and address threats immediately.
-   |
-| Query Flexibility: Users can create custom queries that are tailored to their specific needs thanks to the flexibility offered by the SQL-like query language in retrieving specific information.
-   | Integration Difficulties: Especially in complicated environments with numerous tools and platforms, integrating OSQuery into the current security and IT infrastructure may call for work and cooperation.
-   |
+| Pros                                        | Cons                                                         |
+|---------------------------------------------|--------------------------------------------------------------|
+| **Centralized Endpoint Visibility:** By providing a centralized method for endpoint visibility, OSQuery enables businesses to see a whole picture of their entire IT infrastructure. | **Learning Curve:** Using OSQuery may require some time for users who are not familiar with SQL. Documentation and training are essential for efficient use. |
+| **Open Source:** Because OSQuery is open-source, it gains from ongoing development and community contributions. This encourages creativity and guarantees the tool's continued relevance in the quickly developing cybersecurity space. | **Resource Usage:** Constant monitoring can still have an impact on system resources, even with OSQuery's lightweight design. In order to prevent performance problems, proper configuration and monitoring are crucial. |
+| **Scalability:** OSQuery can be deployed in a variety of large enterprise environments due to its efficient scalability design. It can process a large number of queries without materially degrading system performance. | **Restricted Response Time:** Although OSQuery offers real-time monitoring features, it might not be as quick as dedicated real-time security tools. It might be necessary for organizations to supplement OSQuery with extra tools in order to detect and address threats immediately. |
+| **Query Flexibility:** Users can create custom queries that are tailored to their specific needs thanks to the flexibility offered by the SQL-like query language in retrieving specific information. | **Integration Difficulties:** Especially in complicated environments with numerous tools and platforms, integrating OSQuery into the current security and IT infrastructure may call for work and cooperation. |
 
 
 

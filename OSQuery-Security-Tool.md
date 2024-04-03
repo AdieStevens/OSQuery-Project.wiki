@@ -1,6 +1,6 @@
 # # What is OSquery? 
 
-QSQuery is an open source, cross platform endpoint visibility and monitoring tool that is designed to provide a unified interface for querying and logging OP(Operating Systems). It makes it so users can query their systems using something like an SQL syntax to retrieve a wide range of data which includes details about hardware, software and configuration settings.
+OSQuery is an open source, cross platform endpoint visibility and monitoring tool that is designed to provide a unified interface for querying and logging OP(Operating Systems). It makes it so users can query their systems using something like an SQL syntax to retrieve a wide range of data which includes details about hardware, software and configuration settings.
 
 There are unified query languages, cross-platform support, real-time monitoring and custom extensions.
 
